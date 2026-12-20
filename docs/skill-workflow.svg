@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="500" viewBox="0 0 640 500" role="img" aria-labelledby="title desc">
+  <title id="title">How the Android Compose Review Skill works</title>
+  <desc id="desc">Choose a Compose screen. The skill checks accessible names and UI state. The review cites code and suggests fixes without editing files or running tests. This is an illustration, not recorded output.</desc>
+  <rect x="1" y="1" width="638" height="498" rx="24" fill="#f4efec" stroke="#ded6d3" stroke-width="2"/>
+  <g font-family="DejaVu Sans, sans-serif">
+    <text x="34" y="53" font-size="32" font-weight="700" fill="#251f21">How the skill works</text>
+    <text x="34" y="84" font-size="20" fill="#585254">Android Compose Review</text>
+    <path d="M66 149v248" stroke="#7ca99b" stroke-width="3"/>
+    <g fill="#fff" stroke="#e3dcda" stroke-width="2">
+      <rect x="34" y="110" width="572" height="99" rx="16"/>
+      <rect x="34" y="226" width="572" height="99" rx="16"/>
+      <rect x="34" y="342" width="572" height="99" rx="16"/>
+    </g>
+    <g fill="#d4e9e0">
+      <circle cx="66" cy="144" r="19"/>
+      <circle cx="66" cy="260" r="19"/>
+      <circle cx="66" cy="376" r="19"/>
+    </g>
+    <g font-size="21" font-weight="700" text-anchor="middle" fill="#244b3f">
+      <text x="66" y="151">1</text>
+      <text x="66" y="267">2</text>
+      <text x="66" y="383">3</text>
+    </g>
+    <g font-size="26" font-weight="700" fill="#251f21">
+      <text x="100" y="151">Choose a Compose screen</text>
+      <text x="100" y="267">Apply the review checklist</text>
+      <text x="100" y="383">Get findings with code locations</text>
+    </g>
+    <g font-size="22" fill="#585254">
+      <text x="100" y="180">Point Claude Code at a Kotlin file.</text>
+      <text x="100" y="296">Check accessible names and UI state.</text>
+      <text x="100" y="412">See the impact and suggested fixes.</text>
+      <text x="34" y="475" font-size="19">Illustration only. No builds or tests run.</text>
+    </g>
+  </g>
+</svg>
